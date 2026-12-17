@@ -148,7 +148,7 @@ SQLite provides persistent local storage on the device.
 Clone the repository:
 
 ```bash
-git clone <YOUR_REPOSITORY_URL>
+git clone <https://github.com/darshansoni09/offline_first.git>
 ```
 
 Navigate to the project:
